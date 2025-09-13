@@ -1,0 +1,41 @@
+Bug ID: 1204310
+Title: My login window does not accept special characters
+Product: Core
+Component: Security
+Version: 8 Branch
+Platform: Windows 7 (Unspecified)
+Type: Defect
+Priority: P3
+Severity: S3
+Status: UNCONFIRMED
+Opened: 10 years ago
+Updated: 1 year ago
+Reporter: Nikyta
+
+Description:
+User Agent: Mozilla/5.0 (Windows NT 6.1; WOW64; rv:39.0) Gecko/20100101 Firefox/39.0
+Build ID: 20150626112833
+
+Steps to Reproduce:
+- Try entering a password with upper case, lower case, and special characters.
+
+Actual Results:
+- Password field only accepts upper and lower case letters, not special characters.
+
+Expected Results:
+- Password field should accept upper case, lower case, and special characters.
+
+---
+
+Comments:
+Comment 1 (Kartikaya Gupta, 10 years ago):
+- What website are you trying to enter a password on? Is this on Firefox on a Windows device? Tablet or desktop?
+- Severity changed: critical → normal
+- Priority changed: P1 → P3
+- Whiteboard: Credentials Specific
+
+System Updates:
+- Severity updated to S3
+- Component updated to Security
+- OS updated to Windows 7
+- Keywords: highrisk
